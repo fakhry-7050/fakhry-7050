@@ -137,10 +137,6 @@ Five things I've built, from idea to live URL:
 </p>
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fakhry-7050&layout=compact&hide_border=true&theme=tokyonight&bg_color=0B1220&title_color=22D3EE&text_color=C7D5F2&border_radius=10" alt="Most used languages">
-</p>
-
-<p align="center">
   <img src="assets/divider.svg" alt="" width="100%">
 </p>
 
