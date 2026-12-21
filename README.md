@@ -63,12 +63,12 @@ I like building things end-to-end — from a zero-framework portfolio you scroll
 ## GitHub
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=fakhry-7050&show_icons=true&hide_border=true&include_all_commits=true&theme=tokyonight&bg_color=0B1220&title_color=22D3EE&icon_color=8B5CF6&text_color=C7D5F2&border_radius=10" alt="GitHub stats">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=fakhry-7050&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0B1220&title_color=22D3EE&icon_color=8B5CF6&text_color=C7D5F2&border_radius=10" alt="GitHub stats">
   <img height="160" src="https://streak-stats.demolab.com?user=fakhry-7050&hide_border=true&theme=tokyonight&background=0B1220&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE&sideNums=E8EEFB&dates=7C8BA8&currStreakNum=E8EEFB&sideLabels=9EE8F7&border_radius=10" alt="GitHub streak">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fakhry-7050&theme=tokyo-night&hide_border=true&bg_color=0B1220&color=22D3EE&line=8B5CF6&point=38BDF8&area=true&radius=10" width="100%" alt="Contribution activity graph">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fakhry-7050&layout=compact&hide_border=true&theme=tokyonight&bg_color=0B1220&title_color=22D3EE&text_color=C7D5F2" alt="Most used languages">
 </p>
 
 ## Currently
