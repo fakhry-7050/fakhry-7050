@@ -119,7 +119,7 @@ Six things I've built, from idea to live URL:
 | **CareBox** | A responsive home-monitoring PWA with a built-in simulator and an adapter architecture ready for an ESP32 gateway. | `JavaScript` `PWA` | [Open ↗](https://carebpx.vercel.app) |
 | **ISET Djerba Navigator** | An interactive campus map: instant search, filters, markers, an animated route, a guide and a quiz. | `SVG Map` `JavaScript` | [Open ↗](https://iset-djerba.vercel.app) |
 | **Sahri** | A Windows PC monitor, whitelisted cleaner and offline rule-based Agent that runs entirely on your PC. No cloud, no account. | `Python` `Vanilla JS` | [Download ↗](https://github.com/fakhry-7050/sahri/releases/latest) |
-| **Portfolio** | My personal site: a scroll-into-the-laptop hero and five project demos playing live on the screen. | `HTML` `CSS` `JS` | [Open ↗](https://fakhreddine-loussaif.vercel.app) |
+| **Portfolio** | My personal site: a scroll-into-the-laptop hero and six project demos playing live on the screen. | `HTML` `CSS` `JS` | [Open ↗](https://fakhreddine-loussaif.vercel.app) |
 | **DJERBA VIBE** | A summer in Djerba cut into 64 seconds — 44 shots, no text, one track. Pure rhythm. | `Video` `Editing` | — |
 
 <p align="center">
